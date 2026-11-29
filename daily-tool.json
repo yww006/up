@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-28",
-  "dateFormatted": "2026年11月28日星期六",
+  "date": "2026-11-29",
+  "dateFormatted": "2026年11月29日星期日",
   "tool": {
-    "id": "websocket-test",
-    "name": "WebSocket 压测",
-    "description": "并发连接/消息吞吐/延迟分位数/错误率/重连率、自定义负载/协议、实时图表、报告导出",
-    "category": "性能",
+    "id": "api-mock",
+    "name": "API Mock 服务",
+    "description": "OpenAPI/Swagger → Mock Server、动态数据/模板/延迟/错误率/场景、团队协作/版本控制/部署预览",
+    "category": "开发",
     "tags": [
-      "WebSocket",
-      "压测",
-      "并发",
-      "吞吐",
-      "延迟"
+      "Mock",
+      "API",
+      "OpenAPI",
+      "Swagger",
+      "前端开发"
     ],
-    "icon": "📡",
-    "url": "https://www.websocket.org/echo.html",
+    "icon": "🎭",
+    "url": "https://mocki.io/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 333
+  "dayOfYear": 334
 }

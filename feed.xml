@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 05:10:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:10:38 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🎭 API Mock 服务 — 开发</title>
+      <link>https://yww006.github.io/up/https://mocki.io/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://mocki.io/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>API Mock 服务</strong> (开发)</p>
+        <p>OpenAPI/Swagger → Mock Server、动态数据/模板/延迟/错误率/场景、团队协作/版本控制/部署预览</p>
+        <p>标签: Mock, API, OpenAPI, Swagger, 前端开发</p>
+        <p><a href="https://yww006.github.io/up/https://mocki.io/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📡 WebSocket 压测 — 性能</title>
       <link>https://yww006.github.io/up/https://www.websocket.org/echo.html</link>
@@ -442,21 +457,6 @@
         <p>全 Unicode Emoji 搜索/分类/皮肤色/组合、复制字符/代码/短代码、常用/最近、自定义收藏</p>
         <p>标签: Emoji, 表情符号, Unicode, 搜索</p>
         <p><a href="https://yww006.github.io/up/https://emojipedia.org/">立即使用 →</a></p>
-      ]]></description>
-      <category>趣味</category>
-    </item>
-      
-
-    <item>
-      <title>🎭 ASCII 艺术生成器 — 趣味</title>
-      <link>https://yww006.github.io/up/https://patorjk.com/software/taag/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://patorjk.com/software/taag/</guid>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>ASCII 艺术生成器</strong> (趣味)</p>
-        <p>文本 → FIGlet 字体/大字符、图片 → ASCII/字符画/彩色 ANSI、动画 → ASCII 视频、字体库预览</p>
-        <p>标签: ASCII, 字符画, FIGlet, ANSI</p>
-        <p><a href="https://yww006.github.io/up/https://patorjk.com/software/taag/">立即使用 →</a></p>
       ]]></description>
       <category>趣味</category>
     </item>
