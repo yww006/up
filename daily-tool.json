@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-29",
-  "dateFormatted": "2026年11月29日星期日",
+  "date": "2026-11-30",
+  "dateFormatted": "2026年11月30日星期一",
   "tool": {
-    "id": "api-mock",
-    "name": "API Mock 服务",
-    "description": "OpenAPI/Swagger → Mock Server、动态数据/模板/延迟/错误率/场景、团队协作/版本控制/部署预览",
+    "id": "graphql-voyager",
+    "name": "GraphQL 可视化探索",
+    "description": "Schema → 交互式依赖图、类型/字段/关系/指令、搜索/筛选/聚焦、导出 SVG/PNG/GraphQL SDL",
     "category": "开发",
     "tags": [
-      "Mock",
-      "API",
-      "OpenAPI",
-      "Swagger",
-      "前端开发"
+      "GraphQL",
+      "可视化",
+      "Schema",
+      "依赖图",
+      "探索"
     ],
-    "icon": "🎭",
-    "url": "https://mocki.io/",
+    "icon": "🕸️",
+    "url": "https://graphql-voyager.netlify.app/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 334
+  "dayOfYear": 335
 }

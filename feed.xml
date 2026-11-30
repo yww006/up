@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:10:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:45:26 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🕸️ GraphQL 可视化探索 — 开发</title>
+      <link>https://yww006.github.io/up/https://graphql-voyager.netlify.app/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://graphql-voyager.netlify.app/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>GraphQL 可视化探索</strong> (开发)</p>
+        <p>Schema → 交互式依赖图、类型/字段/关系/指令、搜索/筛选/聚焦、导出 SVG/PNG/GraphQL SDL</p>
+        <p>标签: GraphQL, 可视化, Schema, 依赖图, 探索</p>
+        <p><a href="https://yww006.github.io/up/https://graphql-voyager.netlify.app/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🎭 API Mock 服务 — 开发</title>
       <link>https://yww006.github.io/up/https://mocki.io/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://www.color-blindness.com/coblis-color-blindness-simulator/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>😀 Emoji 选择器/搜索 — 趣味</title>
-      <link>https://yww006.github.io/up/https://emojipedia.org/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://emojipedia.org/</guid>
-      <pubDate>Sat, 31 Oct 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Emoji 选择器/搜索</strong> (趣味)</p>
-        <p>全 Unicode Emoji 搜索/分类/皮肤色/组合、复制字符/代码/短代码、常用/最近、自定义收藏</p>
-        <p>标签: Emoji, 表情符号, Unicode, 搜索</p>
-        <p><a href="https://yww006.github.io/up/https://emojipedia.org/">立即使用 →</a></p>
-      ]]></description>
-      <category>趣味</category>
     </item>
       
   </channel>
