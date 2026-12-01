@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-30",
-  "dateFormatted": "2026年11月30日星期一",
+  "date": "2026-12-01",
+  "dateFormatted": "2026年12月1日星期二",
   "tool": {
-    "id": "graphql-voyager",
-    "name": "GraphQL 可视化探索",
-    "description": "Schema → 交互式依赖图、类型/字段/关系/指令、搜索/筛选/聚焦、导出 SVG/PNG/GraphQL SDL",
-    "category": "开发",
+    "id": "dbdiagram",
+    "name": "数据库 ER 图设计",
+    "description": "DBML → ER 图、表/字段/关系/索引/注释、导出 SQL/MySQL/PostgreSQL/SQLite/MongoDB、版本控制、团队协作",
+    "category": "数据",
     "tags": [
-      "GraphQL",
-      "可视化",
-      "Schema",
-      "依赖图",
-      "探索"
+      "ER图",
+      "数据库设计",
+      "DBML",
+      "SQL导出",
+      "建模"
     ],
-    "icon": "🕸️",
-    "url": "https://graphql-voyager.netlify.app/",
+    "icon": "🗃️",
+    "url": "https://dbdiagram.io/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 335
+  "dayOfYear": 336
 }
