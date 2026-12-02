@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-01",
-  "dateFormatted": "2026年12月1日星期二",
+  "date": "2026-12-02",
+  "dateFormatted": "2026年12月2日星期三",
   "tool": {
-    "id": "dbdiagram",
-    "name": "数据库 ER 图设计",
-    "description": "DBML → ER 图、表/字段/关系/索引/注释、导出 SQL/MySQL/PostgreSQL/SQLite/MongoDB、版本控制、团队协作",
-    "category": "数据",
+    "id": "mermaid-live",
+    "name": "Mermaid 图表编辑器",
+    "description": "流程图/时序图/类图/状态图/ER图/Gantt/饼图/思维导图/时间线、实时预览/主题/导出 SVG/PNG/Markdown",
+    "category": "写作",
     "tags": [
-      "ER图",
-      "数据库设计",
-      "DBML",
-      "SQL导出",
-      "建模"
+      "Mermaid",
+      "图表",
+      "流程图",
+      "时序图",
+      "导出"
     ],
-    "icon": "🗃️",
-    "url": "https://dbdiagram.io/",
-    "featured": false
+    "icon": "📊",
+    "url": "https://mermaid.live/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 336
+  "dayOfYear": 337
 }

@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:34:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:47:03 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📊 Mermaid 图表编辑器 — 写作</title>
+      <link>https://yww006.github.io/up/https://mermaid.live/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://mermaid.live/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Mermaid 图表编辑器</strong> (写作)</p>
+        <p>流程图/时序图/类图/状态图/ER图/Gantt/饼图/思维导图/时间线、实时预览/主题/导出 SVG/PNG/Markdown</p>
+        <p>标签: Mermaid, 图表, 流程图, 时序图, 导出</p>
+        <p><a href="https://yww006.github.io/up/https://mermaid.live/">立即使用 →</a></p>
+      ]]></description>
+      <category>写作</category>
+    </item>
+      
+
     <item>
       <title>🗃️ 数据库 ER 图设计 — 数据</title>
       <link>https://yww006.github.io/up/https://dbdiagram.io/</link>
@@ -442,21 +457,6 @@
         <p>关键帧可视化编辑、缓动函数曲线、transform/opacity/color/clip-path、@property 动画、导出 CSS/JS</p>
         <p>标签: CSS, 动画, 关键帧, 缓动函数</p>
         <p><a href="https://yww006.github.io/up/https://animista.net/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>📐 CSS 布局生成器 — 设计</title>
-      <link>https://yww006.github.io/up/https://csslayout.io/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://csslayout.io/</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>CSS 布局生成器</strong> (设计)</p>
-        <p>Flexbox/Grid/Masonry/Holy Grail/Sidebar/Navbar/Card/Modal 可视化构建、响应式断点、代码导出、Tailwind 类</p>
-        <p>标签: CSS, 布局, Flexbox, Grid, Tailwind</p>
-        <p><a href="https://yww006.github.io/up/https://csslayout.io/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
     </item>
