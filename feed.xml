@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:47:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:30:18 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🌱 PlantUML 编辑器 — 写作</title>
+      <link>https://yww006.github.io/up/https://www.plantuml.com/plantuml/uml/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.plantuml.com/plantuml/uml/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>PlantUML 编辑器</strong> (写作)</p>
+        <p>UML 全谱系、实时渲染/语法高亮/自动完成/错误提示、包含标准库/C4/Archimate、导出 SVG/PNG/TXT</p>
+        <p>标签: PlantUML, UML, 架构图, 时序图, 类图</p>
+        <p><a href="https://yww006.github.io/up/https://www.plantuml.com/plantuml/uml/">立即使用 →</a></p>
+      ]]></description>
+      <category>写作</category>
+    </item>
+      
+
     <item>
       <title>📊 Mermaid 图表编辑器 — 写作</title>
       <link>https://yww006.github.io/up/https://mermaid.live/</link>
@@ -442,21 +457,6 @@
         <p>聚合 Lucide/Phosphor/Tabler/Heroicons/Feather/Material/FontAwesome，搜索/预览/下载 SVG/PNG/React/Vue 组件</p>
         <p>标签: 图标, SVG, Lucide, React组件, 下载</p>
         <p><a href="https://yww006.github.io/up/https://icones.js.org/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>✨ CSS 动画生成器 — 设计</title>
-      <link>https://yww006.github.io/up/https://animista.net/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://animista.net/</guid>
-      <pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>CSS 动画生成器</strong> (设计)</p>
-        <p>关键帧可视化编辑、缓动函数曲线、transform/opacity/color/clip-path、@property 动画、导出 CSS/JS</p>
-        <p>标签: CSS, 动画, 关键帧, 缓动函数</p>
-        <p><a href="https://yww006.github.io/up/https://animista.net/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
     </item>
