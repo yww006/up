@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-03",
-  "dateFormatted": "2026年12月3日星期四",
+  "date": "2026-12-04",
+  "dateFormatted": "2026年12月4日星期五",
   "tool": {
-    "id": "plantuml",
-    "name": "PlantUML 编辑器",
-    "description": "UML 全谱系、实时渲染/语法高亮/自动完成/错误提示、包含标准库/C4/Archimate、导出 SVG/PNG/TXT",
-    "category": "写作",
+    "id": "excalidraw",
+    "name": "手绘风白板",
+    "description": "无限画布、形状/箭头/文本/图片/框架、手绘风格/暗黑模式/网格/对齐、导出 PNG/SVG/Excalidraw/嵌入",
+    "category": "设计",
     "tags": [
-      "PlantUML",
-      "UML",
-      "架构图",
-      "时序图",
-      "类图"
+      "白板",
+      "手绘",
+      "Excalidraw",
+      "草图",
+      "协作"
     ],
-    "icon": "🌱",
-    "url": "https://www.plantuml.com/plantuml/uml/",
-    "featured": false
+    "icon": "✏️",
+    "url": "https://excalidraw.com/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 338
+  "dayOfYear": 339
 }

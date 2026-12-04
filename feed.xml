@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:30:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:47:37 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>✏️ 手绘风白板 — 设计</title>
+      <link>https://yww006.github.io/up/https://excalidraw.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://excalidraw.com/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>手绘风白板</strong> (设计)</p>
+        <p>无限画布、形状/箭头/文本/图片/框架、手绘风格/暗黑模式/网格/对齐、导出 PNG/SVG/Excalidraw/嵌入</p>
+        <p>标签: 白板, 手绘, Excalidraw, 草图, 协作</p>
+        <p><a href="https://yww006.github.io/up/https://excalidraw.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>🌱 PlantUML 编辑器 — 写作</title>
       <link>https://yww006.github.io/up/https://www.plantuml.com/plantuml/uml/</link>
@@ -442,21 +457,6 @@
         <p>网格渐变可视化编辑、控制点拖拽、模糊/透明度/颜色、导出 CSS/SVG/Canvas/PNG、动态动画预设</p>
         <p>标签: Mesh Gradient, 网格渐变, 背景, SVG</p>
         <p><a href="https://yww006.github.io/up/https://css-gradient.com/mesh-gradient/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>🔍 图标搜索/下载 — 设计</title>
-      <link>https://yww006.github.io/up/https://icones.js.org/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://icones.js.org/</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>图标搜索/下载</strong> (设计)</p>
-        <p>聚合 Lucide/Phosphor/Tabler/Heroicons/Feather/Material/FontAwesome，搜索/预览/下载 SVG/PNG/React/Vue 组件</p>
-        <p>标签: 图标, SVG, Lucide, React组件, 下载</p>
-        <p><a href="https://yww006.github.io/up/https://icones.js.org/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
     </item>
