@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:47:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:53:12 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔄 Figma 转代码 — 设计</title>
+      <link>https://yww006.github.io/up/https://github.com/Alexander-Zaitsev/figma-to-code</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://github.com/Alexander-Zaitsev/figma-to-code</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Figma 转代码</strong> (设计)</p>
+        <p>Figma 链接 → React/Vue/Svelte/HTML+Tailwind/Flutter 代码、Auto Layout 还原、组件复用/Props/响应式、设计令牌</p>
+        <p>标签: Figma, 转代码, React, Tailwind, 设计交付</p>
+        <p><a href="https://yww006.github.io/up/https://github.com/Alexander-Zaitsev/figma-to-code">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>✏️ 手绘风白板 — 设计</title>
       <link>https://yww006.github.io/up/https://excalidraw.com/</link>
@@ -442,21 +457,6 @@
         <p>毛玻璃效果可视化、背景模糊/透明度/边框/阴影/噪点纹理、iOS/macOS/Windows 11 预设、CSS/Tailwind 导出</p>
         <p>标签: Glassmorphism, 毛玻璃, 磨砂玻璃, CSS</p>
         <p><a href="https://yww006.github.io/up/https://glassmorphism.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>🎨 Mesh Gradient 生成器 — 设计</title>
-      <link>https://yww006.github.io/up/https://css-gradient.com/mesh-gradient/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://css-gradient.com/mesh-gradient/</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Mesh Gradient 生成器</strong> (设计)</p>
-        <p>网格渐变可视化编辑、控制点拖拽、模糊/透明度/颜色、导出 CSS/SVG/Canvas/PNG、动态动画预设</p>
-        <p>标签: Mesh Gradient, 网格渐变, 背景, SVG</p>
-        <p><a href="https://yww006.github.io/up/https://css-gradient.com/mesh-gradient/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
     </item>

@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-04",
-  "dateFormatted": "2026年12月4日星期五",
+  "date": "2026-12-05",
+  "dateFormatted": "2026年12月5日星期六",
   "tool": {
-    "id": "excalidraw",
-    "name": "手绘风白板",
-    "description": "无限画布、形状/箭头/文本/图片/框架、手绘风格/暗黑模式/网格/对齐、导出 PNG/SVG/Excalidraw/嵌入",
+    "id": "figma-to-code",
+    "name": "Figma 转代码",
+    "description": "Figma 链接 → React/Vue/Svelte/HTML+Tailwind/Flutter 代码、Auto Layout 还原、组件复用/Props/响应式、设计令牌",
     "category": "设计",
     "tags": [
-      "白板",
-      "手绘",
-      "Excalidraw",
-      "草图",
-      "协作"
+      "Figma",
+      "转代码",
+      "React",
+      "Tailwind",
+      "设计交付"
     ],
-    "icon": "✏️",
-    "url": "https://excalidraw.com/",
-    "featured": true
+    "icon": "🔄",
+    "url": "https://github.com/Alexander-Zaitsev/figma-to-code",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 339
+  "dayOfYear": 340
 }
