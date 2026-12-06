@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:53:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:30:47 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📚 组件文档预览 — 开发</title>
+      <link>https://yww006.github.io/up/https://storybook.js.org/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://storybook.js.org/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>组件文档预览</strong> (开发)</p>
+        <p>Storybook 静态构建托管、Story 搜索/分类/Controls/Actions/Accessibility、设计系统文档、视觉回归测试</p>
+        <p>标签: Storybook, 组件库, 文档, 设计系统, 视觉测试</p>
+        <p><a href="https://yww006.github.io/up/https://storybook.js.org/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🔄 Figma 转代码 — 设计</title>
       <link>https://yww006.github.io/up/https://github.com/Alexander-Zaitsev/figma-to-code</link>
@@ -442,21 +457,6 @@
         <p>新拟态风格可视化、双阴影/亮暗模式/圆角/深度/颜色、按钮/卡片/输入框/开关预设、CSS/Figma 导出</p>
         <p>标签: Neumorphism, 新拟态, 软UI, 阴影</p>
         <p><a href="https://yww006.github.io/up/https://neumorphism.io/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
-    </item>
-      
-
-    <item>
-      <title>🔍 Glassmorphism 生成器 — 设计</title>
-      <link>https://yww006.github.io/up/https://glassmorphism.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://glassmorphism.com/</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Glassmorphism 生成器</strong> (设计)</p>
-        <p>毛玻璃效果可视化、背景模糊/透明度/边框/阴影/噪点纹理、iOS/macOS/Windows 11 预设、CSS/Tailwind 导出</p>
-        <p>标签: Glassmorphism, 毛玻璃, 磨砂玻璃, CSS</p>
-        <p><a href="https://yww006.github.io/up/https://glassmorphism.com/">立即使用 →</a></p>
       ]]></description>
       <category>设计</category>
     </item>

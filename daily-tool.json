@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-05",
-  "dateFormatted": "2026年12月5日星期六",
+  "date": "2026-12-06",
+  "dateFormatted": "2026年12月6日星期日",
   "tool": {
-    "id": "figma-to-code",
-    "name": "Figma 转代码",
-    "description": "Figma 链接 → React/Vue/Svelte/HTML+Tailwind/Flutter 代码、Auto Layout 还原、组件复用/Props/响应式、设计令牌",
-    "category": "设计",
+    "id": "storybook",
+    "name": "组件文档预览",
+    "description": "Storybook 静态构建托管、Story 搜索/分类/Controls/Actions/Accessibility、设计系统文档、视觉回归测试",
+    "category": "开发",
     "tags": [
-      "Figma",
-      "转代码",
-      "React",
-      "Tailwind",
-      "设计交付"
+      "Storybook",
+      "组件库",
+      "文档",
+      "设计系统",
+      "视觉测试"
     ],
-    "icon": "🔄",
-    "url": "https://github.com/Alexander-Zaitsev/figma-to-code",
+    "icon": "📚",
+    "url": "https://storybook.js.org/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 340
+  "dayOfYear": 341
 }
