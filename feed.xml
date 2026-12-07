@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:30:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:51:14 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📈 NPM 包对比/趋势 — 开发</title>
+      <link>https://yww006.github.io/up/https://www.npmtrends.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.npmtrends.com/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>NPM 包对比/趋势</strong> (开发)</p>
+        <p>多包下载量/版本/依赖/体积/许可证/维护状态/关键词对比、周/月/年趋势图、相似包推荐、安全漏洞</p>
+        <p>标签: NPM, 包对比, 下载量, 趋势, 依赖分析</p>
+        <p><a href="https://yww006.github.io/up/https://www.npmtrends.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📚 组件文档预览 — 开发</title>
       <link>https://yww006.github.io/up/https://storybook.js.org/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://tailwindconfig.com/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>☁️ Neumorphism 生成器 — 设计</title>
-      <link>https://yww006.github.io/up/https://neumorphism.io/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://neumorphism.io/</guid>
-      <pubDate>Sat, 07 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Neumorphism 生成器</strong> (设计)</p>
-        <p>新拟态风格可视化、双阴影/亮暗模式/圆角/深度/颜色、按钮/卡片/输入框/开关预设、CSS/Figma 导出</p>
-        <p>标签: Neumorphism, 新拟态, 软UI, 阴影</p>
-        <p><a href="https://yww006.github.io/up/https://neumorphism.io/">立即使用 →</a></p>
-      ]]></description>
-      <category>设计</category>
     </item>
       
   </channel>
