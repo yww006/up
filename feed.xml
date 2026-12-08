@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:51:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:47:43 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📦 包体积查询 — 开发</title>
+      <link>https://yww006.github.io/up/https://bundlephobia.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://bundlephobia.com/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>包体积查询</strong> (开发)</p>
+        <p>包名 → minified/gzipped 大小、依赖树/副作用/ESM 支持/类型定义/导出分析、同类包体积对比、安装命令</p>
+        <p>标签: 包体积, Bundlephobia, 依赖分析, Tree-shaking, ESM</p>
+        <p><a href="https://yww006.github.io/up/https://bundlephobia.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📈 NPM 包对比/趋势 — 开发</title>
       <link>https://yww006.github.io/up/https://www.npmtrends.com/</link>
@@ -442,21 +457,6 @@
         <p>Conventional Commits 可视化构建、类型/范围/主题/正文/脚注、Emoji/破坏性变更、Git Hooks 集成模板</p>
         <p>标签: Git, Commit, Conventional Commits, 规范</p>
         <p><a href="https://yww006.github.io/up/https://commitlint.js.org/">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>🎯 Tailwind 配置可视化 — 开发</title>
-      <link>https://yww006.github.io/up/https://tailwindconfig.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://tailwindconfig.com/</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Tailwind 配置可视化</strong> (开发)</p>
-        <p>主题色/间距/字体/断点/阴影/动画 可视化编辑、预设导入、配置文件导出、JIT 类名预览、插件管理</p>
-        <p>标签: Tailwind, 配置, 主题, CSS框架</p>
-        <p><a href="https://yww006.github.io/up/https://tailwindconfig.com/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
     </item>

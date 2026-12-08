@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-07",
-  "dateFormatted": "2026年12月7日星期一",
+  "date": "2026-12-08",
+  "dateFormatted": "2026年12月8日星期二",
   "tool": {
-    "id": "npm-trends",
-    "name": "NPM 包对比/趋势",
-    "description": "多包下载量/版本/依赖/体积/许可证/维护状态/关键词对比、周/月/年趋势图、相似包推荐、安全漏洞",
+    "id": "bundlephobia",
+    "name": "包体积查询",
+    "description": "包名 → minified/gzipped 大小、依赖树/副作用/ESM 支持/类型定义/导出分析、同类包体积对比、安装命令",
     "category": "开发",
     "tags": [
-      "NPM",
-      "包对比",
-      "下载量",
-      "趋势",
-      "依赖分析"
+      "包体积",
+      "Bundlephobia",
+      "依赖分析",
+      "Tree-shaking",
+      "ESM"
     ],
-    "icon": "📈",
-    "url": "https://www.npmtrends.com/",
+    "icon": "📦",
+    "url": "https://bundlephobia.com/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 342
+  "dayOfYear": 343
 }
