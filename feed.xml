@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:47:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:11:25 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🌐 CSS/JS 特性兼容性 — 开发</title>
+      <link>https://yww006.github.io/up/https://caniuse.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://caniuse.com/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>CSS/JS 特性兼容性</strong> (开发)</p>
+        <p>特性名 → 全浏览器版本支持表、polyfill 建议/使用率/规范状态/启用标志、数据来源 caniuse.com、嵌入式查询</p>
+        <p>标签: 兼容性, caniuse, Polyfill, 浏览器支持, CSS/JS</p>
+        <p><a href="https://yww006.github.io/up/https://caniuse.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📦 包体积查询 — 开发</title>
       <link>https://yww006.github.io/up/https://bundlephobia.com/</link>
@@ -442,21 +457,6 @@
         <p>500+ 语言/框架/IDE/OS 模板、多选合并、自定义规则、GitHub 官方模板同步、一键下载/复制</p>
         <p>标签: .gitignore, Git, 模板, 忽略文件</p>
         <p><a href="https://yww006.github.io/up/https://www.toptal.com/developers/gitignore">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>📝 Git Commit Message 生成 — 开发</title>
-      <link>https://yww006.github.io/up/https://commitlint.js.org/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://commitlint.js.org/</guid>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Git Commit Message 生成</strong> (开发)</p>
-        <p>Conventional Commits 可视化构建、类型/范围/主题/正文/脚注、Emoji/破坏性变更、Git Hooks 集成模板</p>
-        <p>标签: Git, Commit, Conventional Commits, 规范</p>
-        <p><a href="https://yww006.github.io/up/https://commitlint.js.org/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
     </item>
