@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-09",
-  "dateFormatted": "2026年12月9日星期三",
+  "date": "2026-12-10",
+  "dateFormatted": "2026年12月10日星期四",
   "tool": {
-    "id": "can-i-use",
-    "name": "CSS/JS 特性兼容性",
-    "description": "特性名 → 全浏览器版本支持表、polyfill 建议/使用率/规范状态/启用标志、数据来源 caniuse.com、嵌入式查询",
-    "category": "开发",
+    "id": "web-vitals",
+    "name": "Core Web Vitals 监控",
+    "description": "LCP/FID/CLS/INP/TTFB 实测、实验室/现场数据、阈值判定/优化建议、历史记录/对比、Lighthouse 集成",
+    "category": "性能",
     "tags": [
-      "兼容性",
-      "caniuse",
-      "Polyfill",
-      "浏览器支持",
-      "CSS/JS"
+      "Web Vitals",
+      "LCP",
+      "CLS",
+      "INP",
+      "性能监控"
     ],
-    "icon": "🌐",
-    "url": "https://caniuse.com/",
+    "icon": "📊",
+    "url": "https://web-vitals.appspot.com/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 344
+  "dayOfYear": 345
 }
