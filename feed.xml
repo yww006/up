@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:45:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:29:41 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔒 隐私政策生成器 — 法律</title>
+      <link>https://yww006.github.io/up/https://www.termsfeed.com/privacy-policy-generator/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.termsfeed.com/privacy-policy-generator/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>隐私政策生成器</strong> (法律)</p>
+        <p>GDPR/CCPA/PIPL 合规、数据收集/用途/共享/权利/联系方式/第三方/国际传输/Cookie、多语言、定期更新提醒</p>
+        <p>标签: 隐私政策, GDPR, CCPA, 合规, Cookie</p>
+        <p><a href="https://yww006.github.io/up/https://www.termsfeed.com/privacy-policy-generator/">立即使用 →</a></p>
+      ]]></description>
+      <category>法律</category>
+    </item>
+      
+
     <item>
       <title>📊 Core Web Vitals 监控 — 性能</title>
       <link>https://yww006.github.io/up/https://web-vitals.appspot.com/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://semver.org/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>⚖️ 开源许可证生成器 — 法律</title>
-      <link>https://yww006.github.io/up/https://choosealicense.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://choosealicense.com/</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>开源许可证生成器</strong> (法律)</p>
-        <p>MIT/Apache-2.0/GPL-3.0/BSD-3/MPL-2.0/AGPL-3.0/Unlicense 选择、年份/作者/项目名填充、兼容性对比、SPDX 标识</p>
-        <p>标签: 许可证, 开源, MIT, Apache, GPL</p>
-        <p><a href="https://yww006.github.io/up/https://choosealicense.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>法律</category>
     </item>
       
   </channel>

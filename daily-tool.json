@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-10",
-  "dateFormatted": "2026年12月10日星期四",
+  "date": "2026-12-11",
+  "dateFormatted": "2026年12月11日星期五",
   "tool": {
-    "id": "web-vitals",
-    "name": "Core Web Vitals 监控",
-    "description": "LCP/FID/CLS/INP/TTFB 实测、实验室/现场数据、阈值判定/优化建议、历史记录/对比、Lighthouse 集成",
-    "category": "性能",
+    "id": "privacy-policy",
+    "name": "隐私政策生成器",
+    "description": "GDPR/CCPA/PIPL 合规、数据收集/用途/共享/权利/联系方式/第三方/国际传输/Cookie、多语言、定期更新提醒",
+    "category": "法律",
     "tags": [
-      "Web Vitals",
-      "LCP",
-      "CLS",
-      "INP",
-      "性能监控"
+      "隐私政策",
+      "GDPR",
+      "CCPA",
+      "合规",
+      "Cookie"
     ],
-    "icon": "📊",
-    "url": "https://web-vitals.appspot.com/",
+    "icon": "🔒",
+    "url": "https://www.termsfeed.com/privacy-policy-generator/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 345
+  "dayOfYear": 346
 }
