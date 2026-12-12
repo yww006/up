@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:29:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:39:21 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📜 服务条款生成器 — 法律</title>
+      <link>https://yww006.github.io/up/https://www.termsfeed.com/terms-conditions-generator/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.termsfeed.com/terms-conditions-generator/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>服务条款生成器</strong> (法律)</p>
+        <p>SaaS/电商/市场/内容/应用 模板、用户义务/知识产权/责任限制/终止/争议解决/管辖法、定制化章节</p>
+        <p>标签: 服务条款, ToS, 法律文档, SaaS, 用户协议</p>
+        <p><a href="https://yww006.github.io/up/https://www.termsfeed.com/terms-conditions-generator/">立即使用 →</a></p>
+      ]]></description>
+      <category>法律</category>
+    </item>
+      
+
     <item>
       <title>🔒 隐私政策生成器 — 法律</title>
       <link>https://yww006.github.io/up/https://www.termsfeed.com/privacy-policy-generator/</link>
@@ -442,21 +457,6 @@
         <p>上传 webpack/rollup/vite/esbuild stats.json → 树状图/旭日图/依赖关系、重复模块/大文件/优化建议</p>
         <p>标签: 打包分析, Webpack, Vite, 体积优化, 依赖分析</p>
         <p><a href="https://yww006.github.io/up/https://webpack.github.io/analyse/">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>🔢 语义化版本计算器 — 开发</title>
-      <link>https://yww006.github.io/up/https://semver.org/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://semver.org/</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>语义化版本计算器</strong> (开发)</p>
-        <p>版本号解析/比较/递增、预发布/构建元数据、范围匹配、^/~/>/= 语法、npm/Go/Rust/Cargo 兼容</p>
-        <p>标签: SemVer, 版本号, 语义化版本, 依赖管理</p>
-        <p><a href="https://yww006.github.io/up/https://semver.org/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
     </item>

@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-11",
-  "dateFormatted": "2026年12月11日星期五",
+  "date": "2026-12-12",
+  "dateFormatted": "2026年12月12日星期六",
   "tool": {
-    "id": "privacy-policy",
-    "name": "隐私政策生成器",
-    "description": "GDPR/CCPA/PIPL 合规、数据收集/用途/共享/权利/联系方式/第三方/国际传输/Cookie、多语言、定期更新提醒",
+    "id": "terms-generator",
+    "name": "服务条款生成器",
+    "description": "SaaS/电商/市场/内容/应用 模板、用户义务/知识产权/责任限制/终止/争议解决/管辖法、定制化章节",
     "category": "法律",
     "tags": [
-      "隐私政策",
-      "GDPR",
-      "CCPA",
-      "合规",
-      "Cookie"
+      "服务条款",
+      "ToS",
+      "法律文档",
+      "SaaS",
+      "用户协议"
     ],
-    "icon": "🔒",
-    "url": "https://www.termsfeed.com/privacy-policy-generator/",
+    "icon": "📜",
+    "url": "https://www.termsfeed.com/terms-conditions-generator/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 346
+  "dayOfYear": 347
 }
