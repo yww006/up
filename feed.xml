@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:39:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:28:55 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🍪 Cookie 同意横幅生成 — 法律</title>
+      <link>https://yww006.github.io/up/https://cookieyes.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://cookieyes.com/</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Cookie 同意横幅生成</strong> (法律)</p>
+        <p>GDPR/ePrivacy 合规、分类/用途/过期/第三方、Google Consent Mode v2/TCF 2.0、自定义样式/位置/语言、脚本生成</p>
+        <p>标签: Cookie, 同意, GDPR, Consent Mode, 横幅</p>
+        <p><a href="https://yww006.github.io/up/https://cookieyes.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>法律</category>
+    </item>
+      
+
     <item>
       <title>📜 服务条款生成器 — 法律</title>
       <link>https://yww006.github.io/up/https://www.termsfeed.com/terms-conditions-generator/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://github.com/GoogleChrome/lighthouse-ci">立即使用 →</a></p>
       ]]></description>
       <category>性能</category>
-    </item>
-      
-
-    <item>
-      <title>📦 打包体积分析 — 开发</title>
-      <link>https://yww006.github.io/up/https://webpack.github.io/analyse/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://webpack.github.io/analyse/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>打包体积分析</strong> (开发)</p>
-        <p>上传 webpack/rollup/vite/esbuild stats.json → 树状图/旭日图/依赖关系、重复模块/大文件/优化建议</p>
-        <p>标签: 打包分析, Webpack, Vite, 体积优化, 依赖分析</p>
-        <p><a href="https://yww006.github.io/up/https://webpack.github.io/analyse/">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
     </item>
       
   </channel>

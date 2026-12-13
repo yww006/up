@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-12",
-  "dateFormatted": "2026年12月12日星期六",
+  "date": "2026-12-13",
+  "dateFormatted": "2026年12月13日星期日",
   "tool": {
-    "id": "terms-generator",
-    "name": "服务条款生成器",
-    "description": "SaaS/电商/市场/内容/应用 模板、用户义务/知识产权/责任限制/终止/争议解决/管辖法、定制化章节",
+    "id": "cookie-consent",
+    "name": "Cookie 同意横幅生成",
+    "description": "GDPR/ePrivacy 合规、分类/用途/过期/第三方、Google Consent Mode v2/TCF 2.0、自定义样式/位置/语言、脚本生成",
     "category": "法律",
     "tags": [
-      "服务条款",
-      "ToS",
-      "法律文档",
-      "SaaS",
-      "用户协议"
+      "Cookie",
+      "同意",
+      "GDPR",
+      "Consent Mode",
+      "横幅"
     ],
-    "icon": "📜",
-    "url": "https://www.termsfeed.com/terms-conditions-generator/",
+    "icon": "🍪",
+    "url": "https://cookieyes.com/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 347
+  "dayOfYear": 348
 }
