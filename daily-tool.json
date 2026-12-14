@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-13",
-  "dateFormatted": "2026年12月13日星期日",
+  "date": "2026-12-14",
+  "dateFormatted": "2026年12月14日星期一",
   "tool": {
-    "id": "cookie-consent",
-    "name": "Cookie 同意横幅生成",
-    "description": "GDPR/ePrivacy 合规、分类/用途/过期/第三方、Google Consent Mode v2/TCF 2.0、自定义样式/位置/语言、脚本生成",
-    "category": "法律",
+    "id": "color-palette",
+    "name": "配色生成器",
+    "description": "一键生成和谐配色方案，支持单色、互补、类似、三角色等色彩理论模式，可导出 CSS/SCSS/Tailwind 变量",
+    "category": "设计",
     "tags": [
-      "Cookie",
-      "同意",
-      "GDPR",
-      "Consent Mode",
-      "横幅"
+      "配色",
+      "设计",
+      "CSS",
+      "Tailwind"
     ],
-    "icon": "🍪",
-    "url": "https://cookieyes.com/",
-    "featured": false
+    "icon": "🎨",
+    "url": "https://coolors.co/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 348
+  "dayOfYear": 349
 }

@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:13:22 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🎨 配色生成器 — 设计</title>
+      <link>https://yww006.github.io/up/https://coolors.co/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://coolors.co/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>配色生成器</strong> (设计)</p>
+        <p>一键生成和谐配色方案，支持单色、互补、类似、三角色等色彩理论模式，可导出 CSS/SCSS/Tailwind 变量</p>
+        <p>标签: 配色, 设计, CSS, Tailwind</p>
+        <p><a href="https://yww006.github.io/up/https://coolors.co/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>🍪 Cookie 同意横幅生成 — 法律</title>
       <link>https://yww006.github.io/up/https://cookieyes.com/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://squoosh.app/">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>🏎️ Lighthouse CI 报告 — 性能</title>
-      <link>https://yww006.github.io/up/https://github.com/GoogleChrome/lighthouse-ci</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://github.com/GoogleChrome/lighthouse-ci</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>Lighthouse CI 报告</strong> (性能)</p>
-        <p>URL → Performance/Accessibility/Best Practices/SEO/PWA 评分、核心 Web Vitals、预算阈值、历史趋势、GitHub PR 注释</p>
-        <p>标签: Lighthouse, 性能, Web Vitals, CI/CD</p>
-        <p><a href="https://yww006.github.io/up/https://github.com/GoogleChrome/lighthouse-ci">立即使用 →</a></p>
-      ]]></description>
-      <category>性能</category>
     </item>
       
   </channel>
