@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:13:22 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:15:22 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📋 JSON 格式化/压缩 — 开发</title>
+      <link>https://yww006.github.io/up/https://jsonformatter.curiousconcept.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://jsonformatter.curiousconcept.com/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>JSON 格式化/压缩</strong> (开发)</p>
+        <p>在线 JSON 格式化、压缩、验证、转 CSV/TypeScript 接口，支持大文件流式处理</p>
+        <p>标签: JSON, 格式化, 验证, TypeScript</p>
+        <p><a href="https://yww006.github.io/up/https://jsonformatter.curiousconcept.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🎨 配色生成器 — 设计</title>
       <link>https://yww006.github.io/up/https://coolors.co/</link>
@@ -442,21 +457,6 @@
         <p>H.264/H.265/VP9/AV1 转码、CRF/比特率/分辨率/帧率控制、硬件加速、字幕烧录、GIF/WebM 生成</p>
         <p>标签: 视频压缩, 转码, H.265, AV1, GIF</p>
         <p><a href="https://yww006.github.io/up/https://www.online-convert.com/video-compressor">立即使用 →</a></p>
-      ]]></description>
-      <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>🖼️ 图片压缩/格式转换 — 工具</title>
-      <link>https://yww006.github.io/up/https://squoosh.app/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://squoosh.app/</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>图片压缩/格式转换</strong> (工具)</p>
-        <p>AVIF/WebP/JPEG/PNG/SVG 压缩、质量/尺寸/渐进式/无损、批量拖拽、压缩率对比、EXIF 保留/移除</p>
-        <p>标签: 图片压缩, WebP, AVIF, 批量处理, 格式转换</p>
-        <p><a href="https://yww006.github.io/up/https://squoosh.app/">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
     </item>
