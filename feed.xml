@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:15:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:25:12 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔑 UUID / NanoID 生成器 — 开发</title>
+      <link>https://yww006.github.io/up/https://www.uuidgenerator.net/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.uuidgenerator.net/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>UUID / NanoID 生成器</strong> (开发)</p>
+        <p>批量生成 UUID v1/v4/v7、NanoID、ULID、短 ID，支持自定义前缀、大小写、数量</p>
+        <p>标签: UUID, NanoID, ULID, ID生成</p>
+        <p><a href="https://yww006.github.io/up/https://www.uuidgenerator.net/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📋 JSON 格式化/压缩 — 开发</title>
       <link>https://yww006.github.io/up/https://jsonformatter.curiousconcept.com/</link>
@@ -442,21 +457,6 @@
         <p>MP3/WAV/FLAC/OGG/AAC 互转、裁剪/淡入淡出/音量/变速/变调、波形可视化、批量处理、ID3 标签编辑</p>
         <p>标签: 音频, 转换, 剪辑, 波形, ID3</p>
         <p><a href="https://yww006.github.io/up/https://twistedwave.com/online/">立即使用 →</a></p>
-      ]]></description>
-      <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>🎬 视频压缩/转码 — 工具</title>
-      <link>https://yww006.github.io/up/https://www.online-convert.com/video-compressor</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://www.online-convert.com/video-compressor</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>视频压缩/转码</strong> (工具)</p>
-        <p>H.264/H.265/VP9/AV1 转码、CRF/比特率/分辨率/帧率控制、硬件加速、字幕烧录、GIF/WebM 生成</p>
-        <p>标签: 视频压缩, 转码, H.265, AV1, GIF</p>
-        <p><a href="https://yww006.github.io/up/https://www.online-convert.com/video-compressor">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
     </item>

@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-15",
-  "dateFormatted": "2026年12月15日星期二",
+  "date": "2026-12-16",
+  "dateFormatted": "2026年12月16日星期三",
   "tool": {
-    "id": "json-formatter",
-    "name": "JSON 格式化/压缩",
-    "description": "在线 JSON 格式化、压缩、验证、转 CSV/TypeScript 接口，支持大文件流式处理",
+    "id": "uuid-generator",
+    "name": "UUID / NanoID 生成器",
+    "description": "批量生成 UUID v1/v4/v7、NanoID、ULID、短 ID，支持自定义前缀、大小写、数量",
     "category": "开发",
     "tags": [
-      "JSON",
-      "格式化",
-      "验证",
-      "TypeScript"
+      "UUID",
+      "NanoID",
+      "ULID",
+      "ID生成"
     ],
-    "icon": "📋",
-    "url": "https://jsonformatter.curiousconcept.com/",
-    "featured": true
+    "icon": "🔑",
+    "url": "https://www.uuidgenerator.net/",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 350
+  "dayOfYear": 351
 }
