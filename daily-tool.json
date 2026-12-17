@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-16",
-  "dateFormatted": "2026年12月16日星期三",
+  "date": "2026-12-17",
+  "dateFormatted": "2026年12月17日星期四",
   "tool": {
-    "id": "uuid-generator",
-    "name": "UUID / NanoID 生成器",
-    "description": "批量生成 UUID v1/v4/v7、NanoID、ULID、短 ID，支持自定义前缀、大小写、数量",
+    "id": "regex-tester",
+    "name": "正则表达式测试器",
+    "description": "实时高亮匹配、分组捕获、替换预览、常用正则库、正则解释器，支持 JS/Python/Go/Rust 语法",
     "category": "开发",
     "tags": [
-      "UUID",
-      "NanoID",
-      "ULID",
-      "ID生成"
+      "正则",
+      "测试",
+      "替换",
+      "解释"
     ],
-    "icon": "🔑",
-    "url": "https://www.uuidgenerator.net/",
-    "featured": false
+    "icon": "🔍",
+    "url": "https://regex101.com/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 351
+  "dayOfYear": 352
 }

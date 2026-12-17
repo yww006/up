@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:25:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:40:36 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔍 正则表达式测试器 — 开发</title>
+      <link>https://yww006.github.io/up/https://regex101.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://regex101.com/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>正则表达式测试器</strong> (开发)</p>
+        <p>实时高亮匹配、分组捕获、替换预览、常用正则库、正则解释器，支持 JS/Python/Go/Rust 语法</p>
+        <p>标签: 正则, 测试, 替换, 解释</p>
+        <p><a href="https://yww006.github.io/up/https://regex101.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🔑 UUID / NanoID 生成器 — 开发</title>
       <link>https://yww006.github.io/up/https://www.uuidgenerator.net/</link>
@@ -442,21 +457,6 @@
         <p>合并/拆分/旋转/压缩/加密/水印/提取图片/转图片/OCR/表单填充/签名/书签/元数据编辑</p>
         <p>标签: PDF, 合并, 拆分, OCR, 水印</p>
         <p><a href="https://yww006.github.io/up/https://www.ilovepdf.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>🎵 音频剪辑/转换 — 工具</title>
-      <link>https://yww006.github.io/up/https://twistedwave.com/online/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://twistedwave.com/online/</guid>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>音频剪辑/转换</strong> (工具)</p>
-        <p>MP3/WAV/FLAC/OGG/AAC 互转、裁剪/淡入淡出/音量/变速/变调、波形可视化、批量处理、ID3 标签编辑</p>
-        <p>标签: 音频, 转换, 剪辑, 波形, ID3</p>
-        <p><a href="https://yww006.github.io/up/https://twistedwave.com/online/">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
     </item>
