@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:40:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:54:45 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔄 Base64 编解码 — 开发</title>
+      <link>https://yww006.github.io/up/https://base64.guru/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://base64.guru/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Base64 编解码</strong> (开发)</p>
+        <p>文本/文件/图片 Base64 编解码，支持 URL-safe 变体、批量处理、拖拽上传</p>
+        <p>标签: Base64, 编码, 解码, 图片转Base64</p>
+        <p><a href="https://yww006.github.io/up/https://base64.guru/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🔍 正则表达式测试器 — 开发</title>
       <link>https://yww006.github.io/up/https://regex101.com/</link>
@@ -442,21 +457,6 @@
         <p>图片/PDF → 文本、多语言/手写/表格识别、位置坐标/置信度、批量处理、导出 TXT/DOCX/JSON/搜索型 PDF</p>
         <p>标签: OCR, 文字识别, 表格识别, 手写识别</p>
         <p><a href="https://yww006.github.io/up/https://www.onlineocr.net/">立即使用 →</a></p>
-      ]]></description>
-      <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>📄 PDF 工具箱 — 工具</title>
-      <link>https://yww006.github.io/up/https://www.ilovepdf.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://www.ilovepdf.com/</guid>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>PDF 工具箱</strong> (工具)</p>
-        <p>合并/拆分/旋转/压缩/加密/水印/提取图片/转图片/OCR/表单填充/签名/书签/元数据编辑</p>
-        <p>标签: PDF, 合并, 拆分, OCR, 水印</p>
-        <p><a href="https://yww006.github.io/up/https://www.ilovepdf.com/">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
     </item>

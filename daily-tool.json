@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-17",
-  "dateFormatted": "2026年12月17日星期四",
+  "date": "2026-12-18",
+  "dateFormatted": "2026年12月18日星期五",
   "tool": {
-    "id": "regex-tester",
-    "name": "正则表达式测试器",
-    "description": "实时高亮匹配、分组捕获、替换预览、常用正则库、正则解释器，支持 JS/Python/Go/Rust 语法",
+    "id": "base64-tool",
+    "name": "Base64 编解码",
+    "description": "文本/文件/图片 Base64 编解码，支持 URL-safe 变体、批量处理、拖拽上传",
     "category": "开发",
     "tags": [
-      "正则",
-      "测试",
-      "替换",
-      "解释"
+      "Base64",
+      "编码",
+      "解码",
+      "图片转Base64"
     ],
-    "icon": "🔍",
-    "url": "https://regex101.com/",
-    "featured": true
+    "icon": "🔄",
+    "url": "https://base64.guru/",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 352
+  "dayOfYear": 353
 }
