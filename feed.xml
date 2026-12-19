@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:54:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:50:58 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🎫 JWT 解码器 — 开发</title>
+      <link>https://yww006.github.io/up/https://jwt.io/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://jwt.io/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>JWT 解码器</strong> (开发)</p>
+        <p>解析 JWT Header/Payload/Signature，验证签名、检查过期时间、显示标准声明、支持 HS256/RS256/ES256</p>
+        <p>标签: JWT, Token, 认证, 调试</p>
+        <p><a href="https://yww006.github.io/up/https://jwt.io/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>🔄 Base64 编解码 — 开发</title>
       <link>https://yww006.github.io/up/https://base64.guru/</link>
@@ -442,21 +457,6 @@
         <p>Code128/EAN-13/UPC-A/QR/DataMatrix/PDF417/Aztec 生成、尺寸/边距/字体/颜色、批量序列号、SVG/PNG 导出</p>
         <p>标签: 条形码, Code128, EAN13, 批量生成, 库存</p>
         <p><a href="https://yww006.github.io/up/https://barcode.tec-it.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>工具</category>
-    </item>
-      
-
-    <item>
-      <title>🔍 OCR 文字识别 — 工具</title>
-      <link>https://yww006.github.io/up/https://www.onlineocr.net/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://www.onlineocr.net/</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>OCR 文字识别</strong> (工具)</p>
-        <p>图片/PDF → 文本、多语言/手写/表格识别、位置坐标/置信度、批量处理、导出 TXT/DOCX/JSON/搜索型 PDF</p>
-        <p>标签: OCR, 文字识别, 表格识别, 手写识别</p>
-        <p><a href="https://yww006.github.io/up/https://www.onlineocr.net/">立即使用 →</a></p>
       ]]></description>
       <category>工具</category>
     </item>

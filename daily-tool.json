@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-18",
-  "dateFormatted": "2026年12月18日星期五",
+  "date": "2026-12-19",
+  "dateFormatted": "2026年12月19日星期六",
   "tool": {
-    "id": "base64-tool",
-    "name": "Base64 编解码",
-    "description": "文本/文件/图片 Base64 编解码，支持 URL-safe 变体、批量处理、拖拽上传",
+    "id": "jwt-decoder",
+    "name": "JWT 解码器",
+    "description": "解析 JWT Header/Payload/Signature，验证签名、检查过期时间、显示标准声明、支持 HS256/RS256/ES256",
     "category": "开发",
     "tags": [
-      "Base64",
-      "编码",
-      "解码",
-      "图片转Base64"
+      "JWT",
+      "Token",
+      "认证",
+      "调试"
     ],
-    "icon": "🔄",
-    "url": "https://base64.guru/",
-    "featured": false
+    "icon": "🎫",
+    "url": "https://jwt.io/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 353
+  "dayOfYear": 354
 }
