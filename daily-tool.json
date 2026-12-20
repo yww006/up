@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-19",
-  "dateFormatted": "2026年12月19日星期六",
+  "date": "2026-12-20",
+  "dateFormatted": "2026年12月20日星期日",
   "tool": {
-    "id": "jwt-decoder",
-    "name": "JWT 解码器",
-    "description": "解析 JWT Header/Payload/Signature，验证签名、检查过期时间、显示标准声明、支持 HS256/RS256/ES256",
+    "id": "timestamp-converter",
+    "name": "时间戳转换器",
+    "description": "Unix 毫秒/秒 ↔ ISO 8601 ↔ 本地时间 ↔ RFC 3339 互转，支持时区切换、相对时间、批量转换",
     "category": "开发",
     "tags": [
-      "JWT",
-      "Token",
-      "认证",
-      "调试"
+      "时间戳",
+      "日期",
+      "时区",
+      "转换"
     ],
-    "icon": "🎫",
-    "url": "https://jwt.io/",
-    "featured": true
+    "icon": "⏰",
+    "url": "https://www.epochconverter.com/",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 354
+  "dayOfYear": 355
 }
