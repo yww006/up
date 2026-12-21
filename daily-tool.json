@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-20",
-  "dateFormatted": "2026年12月20日星期日",
+  "date": "2026-12-21",
+  "dateFormatted": "2026年12月21日星期一",
   "tool": {
-    "id": "timestamp-converter",
-    "name": "时间戳转换器",
-    "description": "Unix 毫秒/秒 ↔ ISO 8601 ↔ 本地时间 ↔ RFC 3339 互转，支持时区切换、相对时间、批量转换",
-    "category": "开发",
+    "id": "hash-generator",
+    "name": "哈希值生成器",
+    "description": "MD5/SHA-1/SHA-256/SHA-512/RIPEMD160/Bcrypt/Argon2 计算，支持文件哈希、HMAC、字符串对比",
+    "category": "安全",
     "tags": [
-      "时间戳",
-      "日期",
-      "时区",
-      "转换"
+      "哈希",
+      "MD5",
+      "SHA256",
+      "Bcrypt",
+      "校验"
     ],
-    "icon": "⏰",
-    "url": "https://www.epochconverter.com/",
+    "icon": "🔐",
+    "url": "https://emn178.github.io/online-tools/hash.html",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 355
+  "dayOfYear": 356
 }
