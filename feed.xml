@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:51:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:34:41 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📱 二维码生成/识别 — 工具</title>
+      <link>https://yww006.github.io/up/https://www.qr-code-generator.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.qr-code-generator.com/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>二维码生成/识别</strong> (工具)</p>
+        <p>生成带 Logo、自定义颜色/纠错级别的二维码，支持 识别上传图片/摄像头扫码，导出 PNG/SVG</p>
+        <p>标签: 二维码, QR码, 生成, 识别</p>
+        <p><a href="https://yww006.github.io/up/https://www.qr-code-generator.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>工具</category>
+    </item>
+      
+
     <item>
       <title>🔐 哈希值生成器 — 安全</title>
       <link>https://yww006.github.io/up/https://emn178.github.io/online-tools/hash.html</link>
@@ -442,21 +457,6 @@
         <p>注册商/注册时间/过期时间/持有者/DNS 服务器/状态、批量查询、到期提醒、域名监控、历史记录</p>
         <p>标签: WHOIS, 域名, 注册信息, 过期监控</p>
         <p><a href="https://yww006.github.io/up/https://whois.domaintools.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>网络</category>
-    </item>
-      
-
-    <item>
-      <title>🌍 DNS 查询工具 — 网络</title>
-      <link>https://yww006.github.io/up/https://dnschecker.org/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://dnschecker.org/</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>DNS 查询工具</strong> (网络)</p>
-        <p>A/AAAA/CNAME/MX/TXT/NS/SOA/CAA 记录查询、多节点/递归/权威、传播检查、DNSSEC 验证、响应时间</p>
-        <p>标签: DNS, 域名解析, 记录查询, 传播检查</p>
-        <p><a href="https://yww006.github.io/up/https://dnschecker.org/">立即使用 →</a></p>
       ]]></description>
       <category>网络</category>
     </item>
