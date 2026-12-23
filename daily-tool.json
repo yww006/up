@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-22",
-  "dateFormatted": "2026年12月22日星期二",
+  "date": "2026-12-23",
+  "dateFormatted": "2026年12月23日星期三",
   "tool": {
-    "id": "qr-code",
-    "name": "二维码生成/识别",
-    "description": "生成带 Logo、自定义颜色/纠错级别的二维码，支持 识别上传图片/摄像头扫码，导出 PNG/SVG",
-    "category": "工具",
+    "id": "markdown-editor",
+    "name": "Markdown 编辑器",
+    "description": "所见即所得 + 源码双栏、实时预览、Mermaid/PlantUML/LaTeX 数学公式、导出 HTML/PDF/图片",
+    "category": "写作",
     "tags": [
-      "二维码",
-      "QR码",
-      "生成",
-      "识别"
+      "Markdown",
+      "编辑器",
+      "Mermaid",
+      "导出PDF"
     ],
-    "icon": "📱",
-    "url": "https://www.qr-code-generator.com/",
+    "icon": "📝",
+    "url": "https://stackedit.io/",
     "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 357
+  "dayOfYear": 358
 }

@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:34:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:47:38 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📝 Markdown 编辑器 — 写作</title>
+      <link>https://yww006.github.io/up/https://stackedit.io/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://stackedit.io/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Markdown 编辑器</strong> (写作)</p>
+        <p>所见即所得 + 源码双栏、实时预览、Mermaid/PlantUML/LaTeX 数学公式、导出 HTML/PDF/图片</p>
+        <p>标签: Markdown, 编辑器, Mermaid, 导出PDF</p>
+        <p><a href="https://yww006.github.io/up/https://stackedit.io/">立即使用 →</a></p>
+      ]]></description>
+      <category>写作</category>
+    </item>
+      
+
     <item>
       <title>📱 二维码生成/识别 — 工具</title>
       <link>https://yww006.github.io/up/https://www.qr-code-generator.com/</link>
@@ -442,21 +457,6 @@
         <p>本机 IP/归属地/ASN/代理检测/VPN/Tor、CIDR 计算/子网划分/掩码/网段/广播地址、IPv4/IPv6 互转</p>
         <p>标签: IP, CIDR, 子网, 归属地, 代理检测</p>
         <p><a href="https://yww006.github.io/up/https://www.ipaddressguide.com/">立即使用 →</a></p>
-      ]]></description>
-      <category>网络</category>
-    </item>
-      
-
-    <item>
-      <title>🔎 WHOIS 域名信息 — 网络</title>
-      <link>https://yww006.github.io/up/https://whois.domaintools.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://whois.domaintools.com/</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>WHOIS 域名信息</strong> (网络)</p>
-        <p>注册商/注册时间/过期时间/持有者/DNS 服务器/状态、批量查询、到期提醒、域名监控、历史记录</p>
-        <p>标签: WHOIS, 域名, 注册信息, 过期监控</p>
-        <p><a href="https://yww006.github.io/up/https://whois.domaintools.com/">立即使用 →</a></p>
       ]]></description>
       <category>网络</category>
     </item>
