@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-23",
-  "dateFormatted": "2026年12月23日星期三",
+  "date": "2026-12-24",
+  "dateFormatted": "2026年12月24日星期四",
   "tool": {
-    "id": "markdown-editor",
-    "name": "Markdown 编辑器",
-    "description": "所见即所得 + 源码双栏、实时预览、Mermaid/PlantUML/LaTeX 数学公式、导出 HTML/PDF/图片",
-    "category": "写作",
+    "id": "cron-expression",
+    "name": "Cron 表达式生成/解析",
+    "description": "可视化构建 Cron 表达式，下次执行时间预测、人类可读说明、支持 Quartz/Linux/Spring 变体",
+    "category": "运维",
     "tags": [
-      "Markdown",
-      "编辑器",
-      "Mermaid",
-      "导出PDF"
+      "Cron",
+      "定时任务",
+      "表达式",
+      "调度"
     ],
-    "icon": "📝",
-    "url": "https://stackedit.io/",
-    "featured": true
+    "icon": "⏲️",
+    "url": "https://crontab.guru/",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 358
+  "dayOfYear": 359
 }
