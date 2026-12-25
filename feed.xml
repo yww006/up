@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:51:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:36:53 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🌐 HTTP 状态码查询 — 网络</title>
+      <link>https://yww006.github.io/up/https://httpstatuses.com/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://httpstatuses.com/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>HTTP 状态码查询</strong> (网络)</p>
+        <p>完整 HTTP 状态码表、分类筛选、搜索、RFC 链接、常见错误场景、响应头参考</p>
+        <p>标签: HTTP, 状态码, API, 调试</p>
+        <p><a href="https://yww006.github.io/up/https://httpstatuses.com/">立即使用 →</a></p>
+      ]]></description>
+      <category>网络</category>
+    </item>
+      
+
     <item>
       <title>⏲️ Cron 表达式生成/解析 — 运维</title>
       <link>https://yww006.github.io/up/https://crontab.guru/</link>
@@ -442,21 +457,6 @@
         <p>URL → 完整重定向链、状态码/Location/Headers、循环检测、最终目标、HSTS 预加载、截图预览</p>
         <p>标签: 重定向, 301, 302, 重定向链, SEO</p>
         <p><a href="https://yww006.github.io/up/https://www.redirect-checker.org/">立即使用 →</a></p>
-      ]]></description>
-      <category>网络</category>
-    </item>
-      
-
-    <item>
-      <title>📋 HTTP Headers 分析 — 网络</title>
-      <link>https://yww006.github.io/up/https://www.httpheadersonline.com/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://www.httpheadersonline.com/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>HTTP Headers 分析</strong> (网络)</p>
-        <p>请求/响应头完整解析、安全头检查/CSP/HSTS/X-Frame-Options/Referrer-Policy、缓存策略、Cookie 解析</p>
-        <p>标签: HTTP Headers, 安全头, CSP, HSTS, 缓存</p>
-        <p><a href="https://yww006.github.io/up/https://www.httpheadersonline.com/">立即使用 →</a></p>
       ]]></description>
       <category>网络</category>
     </item>
