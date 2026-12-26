@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-25",
-  "dateFormatted": "2026年12月25日星期五",
+  "date": "2026-12-26",
+  "dateFormatted": "2026年12月26日星期六",
   "tool": {
-    "id": "http-status",
-    "name": "HTTP 状态码查询",
-    "description": "完整 HTTP 状态码表、分类筛选、搜索、RFC 链接、常见错误场景、响应头参考",
+    "id": "mime-types",
+    "name": "MIME 类型查询",
+    "description": "1000+ MIME 类型、扩展名映射、分类浏览、搜索、Accept 头生成、文件签名对照",
     "category": "网络",
     "tags": [
-      "HTTP",
-      "状态码",
-      "API",
-      "调试"
+      "MIME",
+      "Content-Type",
+      "文件类型",
+      "扩展名"
     ],
-    "icon": "🌐",
-    "url": "https://httpstatuses.com/",
+    "icon": "📄",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 360
+  "dayOfYear": 361
 }
