@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-26",
-  "dateFormatted": "2026年12月26日星期六",
+  "date": "2026-12-27",
+  "dateFormatted": "2026年12月27日星期日",
   "tool": {
-    "id": "mime-types",
-    "name": "MIME 类型查询",
-    "description": "1000+ MIME 类型、扩展名映射、分类浏览、搜索、Accept 头生成、文件签名对照",
-    "category": "网络",
+    "id": "css-gradient",
+    "name": "CSS 渐变生成器",
+    "description": "线性/径向/圆锥渐变可视化编辑、多色停、角度/位置控制、CSS 代码一键复制、Tailwind/SCSS 输出",
+    "category": "设计",
     "tags": [
-      "MIME",
-      "Content-Type",
-      "文件类型",
-      "扩展名"
+      "CSS",
+      "渐变",
+      "背景",
+      "Tailwind"
     ],
-    "icon": "📄",
-    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types",
-    "featured": false
+    "icon": "🌈",
+    "url": "https://cssgradient.io/",
+    "featured": true
   },
   "totalTools": 87,
-  "dayOfYear": 361
+  "dayOfYear": 362
 }
