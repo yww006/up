@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:01:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:36:19 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🌫️ CSS 阴影生成器 — 设计</title>
+      <link>https://yww006.github.io/up/https://html-css-js.com/css/generator/box-shadow/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://html-css-js.com/css/generator/box-shadow/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>CSS 阴影生成器</strong> (设计)</p>
+        <p>多层 box-shadow / text-shadow 可视化调节、X/Y/模糊/扩散/颜色/内阴影、分层导出、Neumorphism 预设</p>
+        <p>标签: CSS, 阴影, Neumorphism, 设计</p>
+        <p><a href="https://yww006.github.io/up/https://html-css-js.com/css/generator/box-shadow/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>🌈 CSS 渐变生成器 — 设计</title>
       <link>https://yww006.github.io/up/https://cssgradient.io/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://mocki.io/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>📡 WebSocket 压测 — 性能</title>
-      <link>https://yww006.github.io/up/https://www.websocket.org/echo.html</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://www.websocket.org/echo.html</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>WebSocket 压测</strong> (性能)</p>
-        <p>并发连接/消息吞吐/延迟分位数/错误率/重连率、自定义负载/协议、实时图表、报告导出</p>
-        <p>标签: WebSocket, 压测, 并发, 吞吐, 延迟</p>
-        <p><a href="https://yww006.github.io/up/https://www.websocket.org/echo.html">立即使用 →</a></p>
-      ]]></description>
-      <category>性能</category>
     </item>
       
   </channel>

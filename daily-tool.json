@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
-  "dateFormatted": "2026年12月27日星期日",
+  "date": "2026-12-28",
+  "dateFormatted": "2026年12月28日星期一",
   "tool": {
-    "id": "css-gradient",
-    "name": "CSS 渐变生成器",
-    "description": "线性/径向/圆锥渐变可视化编辑、多色停、角度/位置控制、CSS 代码一键复制、Tailwind/SCSS 输出",
+    "id": "box-shadow",
+    "name": "CSS 阴影生成器",
+    "description": "多层 box-shadow / text-shadow 可视化调节、X/Y/模糊/扩散/颜色/内阴影、分层导出、Neumorphism 预设",
     "category": "设计",
     "tags": [
       "CSS",
-      "渐变",
-      "背景",
-      "Tailwind"
+      "阴影",
+      "Neumorphism",
+      "设计"
     ],
-    "icon": "🌈",
-    "url": "https://cssgradient.io/",
-    "featured": true
+    "icon": "🌫️",
+    "url": "https://html-css-js.com/css/generator/box-shadow/",
+    "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 362
+  "dayOfYear": 363
 }
