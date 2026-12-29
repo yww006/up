@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-28",
-  "dateFormatted": "2026年12月28日星期一",
+  "date": "2026-12-29",
+  "dateFormatted": "2026年12月29日星期二",
   "tool": {
-    "id": "box-shadow",
-    "name": "CSS 阴影生成器",
-    "description": "多层 box-shadow / text-shadow 可视化调节、X/Y/模糊/扩散/颜色/内阴影、分层导出、Neumorphism 预设",
+    "id": "font-pairing",
+    "name": "字体搭配推荐",
+    "description": "Google Fonts 热门字体搭配、标题/正文预览、中英文混排、字重/行高/字距调节、一键导入代码",
     "category": "设计",
     "tags": [
-      "CSS",
-      "阴影",
-      "Neumorphism",
-      "设计"
+      "字体",
+      "Google Fonts",
+      "排版",
+      "搭配"
     ],
-    "icon": "🌫️",
-    "url": "https://html-css-js.com/css/generator/box-shadow/",
+    "icon": "🔤",
+    "url": "https://fontpair.co/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 363
+  "dayOfYear": 364
 }

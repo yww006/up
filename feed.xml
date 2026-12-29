@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:36:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:04:20 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔤 字体搭配推荐 — 设计</title>
+      <link>https://yww006.github.io/up/https://fontpair.co/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://fontpair.co/</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>字体搭配推荐</strong> (设计)</p>
+        <p>Google Fonts 热门字体搭配、标题/正文预览、中英文混排、字重/行高/字距调节、一键导入代码</p>
+        <p>标签: 字体, Google Fonts, 排版, 搭配</p>
+        <p><a href="https://yww006.github.io/up/https://fontpair.co/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>🌫️ CSS 阴影生成器 — 设计</title>
       <link>https://yww006.github.io/up/https://html-css-js.com/css/generator/box-shadow/</link>
@@ -442,21 +457,6 @@
         <p>Schema → 交互式依赖图、类型/字段/关系/指令、搜索/筛选/聚焦、导出 SVG/PNG/GraphQL SDL</p>
         <p>标签: GraphQL, 可视化, Schema, 依赖图, 探索</p>
         <p><a href="https://yww006.github.io/up/https://graphql-voyager.netlify.app/">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
-    </item>
-      
-
-    <item>
-      <title>🎭 API Mock 服务 — 开发</title>
-      <link>https://yww006.github.io/up/https://mocki.io/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://mocki.io/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>API Mock 服务</strong> (开发)</p>
-        <p>OpenAPI/Swagger → Mock Server、动态数据/模板/延迟/错误率/场景、团队协作/版本控制/部署预览</p>
-        <p>标签: Mock, API, OpenAPI, Swagger, 前端开发</p>
-        <p><a href="https://yww006.github.io/up/https://mocki.io/">立即使用 →</a></p>
       ]]></description>
       <category>开发</category>
     </item>
