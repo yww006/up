@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:04:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:53:56 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>📐 SVG 优化压缩 — 设计</title>
+      <link>https://yww006.github.io/up/https://jakearchibald.github.io/svgomg/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://jakearchibald.github.io/svgomg/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>SVG 优化压缩</strong> (设计)</p>
+        <p>SVGO 驱动，移除冗余属性/注释/元数据、合并路径、精度压缩、保留 viewBox、批量处理、压缩率对比</p>
+        <p>标签: SVG, 优化, 压缩, SVGO</p>
+        <p><a href="https://yww006.github.io/up/https://jakearchibald.github.io/svgomg/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>🔤 字体搭配推荐 — 设计</title>
       <link>https://yww006.github.io/up/https://fontpair.co/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://dbdiagram.io/">立即使用 →</a></p>
       ]]></description>
       <category>数据</category>
-    </item>
-      
-
-    <item>
-      <title>🕸️ GraphQL 可视化探索 — 开发</title>
-      <link>https://yww006.github.io/up/https://graphql-voyager.netlify.app/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://graphql-voyager.netlify.app/</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>GraphQL 可视化探索</strong> (开发)</p>
-        <p>Schema → 交互式依赖图、类型/字段/关系/指令、搜索/筛选/聚焦、导出 SVG/PNG/GraphQL SDL</p>
-        <p>标签: GraphQL, 可视化, Schema, 依赖图, 探索</p>
-        <p><a href="https://yww006.github.io/up/https://graphql-voyager.netlify.app/">立即使用 →</a></p>
-      ]]></description>
-      <category>开发</category>
     </item>
       
   </channel>
