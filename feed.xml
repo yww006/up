@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:53:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:00:41 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🌟 Favicon 多尺寸生成 — 设计</title>
+      <link>https://yww006.github.io/up/https://realfavicongenerator.net/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://realfavicongenerator.net/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>Favicon 多尺寸生成</strong> (设计)</p>
+        <p>上传图片 → 生成 16×16 到 512×512 全尺寸、ICO 打包、Web App Manifest、Apple Touch Icon、PWA 就绪</p>
+        <p>标签: Favicon, PWA, 图标, 多尺寸</p>
+        <p><a href="https://yww006.github.io/up/https://realfavicongenerator.net/">立即使用 →</a></p>
+      ]]></description>
+      <category>设计</category>
+    </item>
+      
+
     <item>
       <title>📐 SVG 优化压缩 — 设计</title>
       <link>https://yww006.github.io/up/https://jakearchibald.github.io/svgomg/</link>
@@ -444,21 +459,6 @@
         <p><a href="https://yww006.github.io/up/https://mermaid.live/">立即使用 →</a></p>
       ]]></description>
       <category>写作</category>
-    </item>
-      
-
-    <item>
-      <title>🗃️ 数据库 ER 图设计 — 数据</title>
-      <link>https://yww006.github.io/up/https://dbdiagram.io/</link>
-      <guid isPermaLink="true">https://yww006.github.io/up/https://dbdiagram.io/</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-      <description><![CDATA[
-        <p><strong>数据库 ER 图设计</strong> (数据)</p>
-        <p>DBML → ER 图、表/字段/关系/索引/注释、导出 SQL/MySQL/PostgreSQL/SQLite/MongoDB、版本控制、团队协作</p>
-        <p>标签: ER图, 数据库设计, DBML, SQL导出, 建模</p>
-        <p><a href="https://yww006.github.io/up/https://dbdiagram.io/">立即使用 →</a></p>
-      ]]></description>
-      <category>数据</category>
     </item>
       
   </channel>

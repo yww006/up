@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-30",
-  "dateFormatted": "2026年12月30日星期三",
+  "date": "2026-12-31",
+  "dateFormatted": "2026年12月31日星期四",
   "tool": {
-    "id": "svg-optimizer",
-    "name": "SVG 优化压缩",
-    "description": "SVGO 驱动，移除冗余属性/注释/元数据、合并路径、精度压缩、保留 viewBox、批量处理、压缩率对比",
+    "id": "favicon-generator",
+    "name": "Favicon 多尺寸生成",
+    "description": "上传图片 → 生成 16×16 到 512×512 全尺寸、ICO 打包、Web App Manifest、Apple Touch Icon、PWA 就绪",
     "category": "设计",
     "tags": [
-      "SVG",
-      "优化",
-      "压缩",
-      "SVGO"
+      "Favicon",
+      "PWA",
+      "图标",
+      "多尺寸"
     ],
-    "icon": "📐",
-    "url": "https://jakearchibald.github.io/svgomg/",
+    "icon": "🌟",
+    "url": "https://realfavicongenerator.net/",
     "featured": false
   },
   "totalTools": 87,
-  "dayOfYear": 365
+  "dayOfYear": 366
 }
