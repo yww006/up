@@ -7,11 +7,26 @@
     <link>https://yww006.github.io/up</link>
     <description>每天推荐一个实用的在线静态工具，涵盖开发、设计、网络、数据、性能、法律等分类，提升工作效率</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:17:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:50:48 GMT</lastBuildDate>
     <atom:link href="https://yww006.github.io/up/feed.xml" rel="self" type="application/rss+xml" />
     <generator>UP Daily Tools Generator</generator>
     <ttl>1440</ttl>
     
+    <item>
+      <title>🔑 UUID / NanoID 生成器 — 开发</title>
+      <link>https://yww006.github.io/up/https://www.uuidgenerator.net/</link>
+      <guid isPermaLink="true">https://yww006.github.io/up/https://www.uuidgenerator.net/</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 GMT</pubDate>
+      <description><![CDATA[
+        <p><strong>UUID / NanoID 生成器</strong> (开发)</p>
+        <p>批量生成 UUID v1/v4/v7、NanoID、ULID、短 ID，支持自定义前缀、大小写、数量</p>
+        <p>标签: UUID, NanoID, ULID, ID生成</p>
+        <p><a href="https://yww006.github.io/up/https://www.uuidgenerator.net/">立即使用 →</a></p>
+      ]]></description>
+      <category>开发</category>
+    </item>
+      
+
     <item>
       <title>📋 JSON 格式化/压缩 — 开发</title>
       <link>https://yww006.github.io/up/https://jsonformatter.curiousconcept.com/</link>
